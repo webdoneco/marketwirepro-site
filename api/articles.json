@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "uid": "4a161c1f825f",
+      "slug": "meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters-4a161c1f825f",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "excerpt": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "content": "<p>Meta has cut 1.5M teen accounts following Australia social media ban: Reuters</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-06T11:06:27.777046+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "d58b8ef16fed",
+      "slug": "openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat-d58b8ef16fed",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "excerpt": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "content": "<p>OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-06T11:06:29.311085+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "97297536d617",
       "slug": "binance-announces-post-quantum-upgrade-for-blockchain-security-97297536d617",
       "title": "Binance announces post-quantum upgrade for blockchain security",
@@ -863,45 +899,9 @@
       "date": "2026-12-04T16:12:58.142703+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "50232193ae9f",
-      "slug": "satoshi-era-bitcoin-awakenings-hit-29k-btc-amid-cryptographic-war-mode-50232193ae9f",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "excerpt": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "content": "<p>Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T07:26:59.293065+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "c5093f19518b",
-      "slug": "trump-signs-law-making-data-centers-pay-their-own-grid-costs-c5093f19518b",
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "excerpt": "Trump signs law making data centers pay their own grid costs",
-      "content": "<p>Trump signs law making data centers pay their own grid costs</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T07:27:00.813612+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-06T02:50:59.857175+00:00",
+  "lastUpdated": "2026-12-06T11:06:31.808604+00:00",
   "totalCount": 50,
-  "newCount": 0
+  "newCount": 2
 }
