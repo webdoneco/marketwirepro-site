@@ -1,6 +1,132 @@
 {
   "articles": [
     {
+      "uid": "496cd204284e",
+      "slug": "nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters-496cd204284e",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "excerpt": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "content": "<p>NSA mulls restrictions on AI-powered cryptography research: Reuters</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:47.778408+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "718b92cb1591",
+      "slug": "cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says-718b92cb1591",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "excerpt": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "content": "<p>Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:49.309573+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "002fe0f4daea",
+      "slug": "crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest-002fe0f4daea",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "excerpt": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "content": "<p>Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:50.840588+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "f7abb6ab3754",
+      "slug": "uk-christmas-spending-seen-flat-at-227bn-as-hiring-weakens-for-a-second-month-f7abb6ab3754",
+      "title": "UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month",
+      "excerpt": "UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month",
+      "content": "<p>UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:52.645595+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "34a2ae8b4a67",
+      "slug": "us-december-umich-prelim-consumer-sentiment-557-vs-530-expected-34a2ae8b4a67",
+      "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+      "excerpt": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+      "content": "<p>US December UMich prelim consumer sentiment 55.7 vs 53.0 expected</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:54.177889+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "61a26098083d",
+      "slug": "warren-buffett-found-3-magic-beans-to-grow-your-wealth-i-find-them-invaluable-61a26098083d",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "excerpt": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "content": "<p>Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:56.068597+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "0f94c7f18ef9",
+      "slug": "we-live-on-a-pension-and-social-security-my-wife-and-i-are-financially-secure-bu-0f94c7f18ef9",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "excerpt": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "content": "<p>‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-07T01:20:57.599214+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "8e0fa7135947",
       "slug": "payward-wins-conditional-occ-approval-for-us-national-trust-bank-8e0fa7135947",
       "title": "Payward wins conditional OCC approval for US national trust bank",
@@ -773,135 +899,9 @@
       "date": "2026-12-04T23:23:20.611146+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "a1ec3f2048fa",
-      "slug": "bitcoin-exchange-inflows-reach-highest-level-since-ftx-collapse-a1ec3f2048fa",
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "excerpt": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "content": "<p>Bitcoin exchange inflows reach highest level since FTX collapse</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T23:23:22.148507+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "6a4db4a29834",
-      "slug": "trump-media-could-get-rekt-as-bitcoin-breaches-estimated-loan-liquidation-levels-6a4db4a29834",
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "excerpt": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "content": "<p>Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T23:23:23.877935+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "95c54f585c52",
-      "slug": "cftc-draws-the-line-on-sports-betting-contracts-in-new-prediction-market-rule-95c54f585c52",
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "excerpt": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "content": "<p>CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T23:23:25.414276+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "784b7a5d1a1f",
-      "slug": "cathie-woods-ark-buys-37-million-in-crypto-stocks-bitcoin-etf-as-market-crashes-784b7a5d1a1f",
-      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "excerpt": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "content": "<p>Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T23:23:26.947160+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e39060bbb4b0",
-      "slug": "bitcoin-crashes-below-50k-as-crypto-fear-hits-record-low-whats-next-e39060bbb4b0",
-      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-      "excerpt": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-      "content": "<p>Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T23:23:28.481057+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "8436ea89ddfe",
-      "slug": "elon-musk-says-bitcoin-faces-no-immediate-risk-from-ai-as-crypto-security-fears--8436ea89ddfe",
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "excerpt": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "content": "<p>Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T23:23:30.014870+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "96189bf637da",
-      "slug": "espresso-clocks-17-second-average-in-quantum-resistant-bitcoin-test-96189bf637da",
-      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-      "excerpt": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-      "content": "<p>Espresso clocks 17-second average in quantum-resistant Bitcoin test</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-04T16:12:44.061824+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-06T19:25:40.031510+00:00",
+  "lastUpdated": "2026-12-07T01:20:59.180476+00:00",
   "totalCount": 50,
-  "newCount": 9
+  "newCount": 7
 }
