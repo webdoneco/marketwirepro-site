@@ -1,6 +1,186 @@
 {
   "articles": [
     {
+      "uid": "93213bb811e2",
+      "slug": "scaramucci-says-bitcoins-price-may-drop-into-the-low-30000-range-report-93213bb811e2",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "excerpt": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "content": "<p>Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:22.388116+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "a36d9d847951",
+      "slug": "ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says-a36d9d847951",
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "excerpt": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "content": "<p>ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:23.922285+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "75021a8619a1",
+      "slug": "us-lawmaker-moves-to-block-cftcs-prediction-market-framework-75021a8619a1",
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "excerpt": "US lawmaker moves to block CFTC’s prediction market framework",
+      "content": "<p>US lawmaker moves to block CFTC’s prediction market framework</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:25.454231+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "81281c88e55f",
+      "slug": "mesh-expands-into-brazil-with-aurex-acquisition-tapping-pix-payment-network-81281c88e55f",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "excerpt": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "content": "<p>Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:26.990936+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "407553a0ea91",
+      "slug": "ledger-finds-7-more-apps-affected-by-private-key-vulnerability-407553a0ea91",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "excerpt": "Ledger finds 7 more apps affected by private key vulnerability",
+      "content": "<p>Ledger finds 7 more apps affected by private key vulnerability</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:28.519702+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "9ba50083dce7",
+      "slug": "ledger-confirms-taproot-flaw-in-older-bitcoin-app-urges-users-to-move-funds-toda-9ba50083dce7",
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "excerpt": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "content": "<p>Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:30.186409+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "7d7bfcb38518",
+      "slug": "investinglive-americas-fx-news-wrap-11-dec-its-a-wrap-fed-talks-hikes-as-oil-sli-7d7bfcb38518",
+      "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+      "excerpt": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+      "content": "<p>investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:31.910327+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "bff5f15d7a79",
+      "slug": "whats-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions-bff5f15d7a79",
+      "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "excerpt": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "content": "<p>What’s on tap next week? US retail sales and three big central bank decisions</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:33.440121+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "2bc2eb5f3c39",
+      "slug": "openai-introduces-gpt-63-astra-2bc2eb5f3c39",
+      "title": "OpenAI introduces GPT 6.3 Astra",
+      "excerpt": "OpenAI introduces GPT 6.3 Astra",
+      "content": "<p>OpenAI introduces GPT 6.3 Astra</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:34.975411+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "7e85f402d59d",
+      "slug": "us-senate-advances-funding-bill-to-avert-government-shutdown-7e85f402d59d",
+      "title": "US Senate advances funding bill to avert government shutdown",
+      "excerpt": "US Senate advances funding bill to avert government shutdown",
+      "content": "<p>US Senate advances funding bill to avert government shutdown</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-12T09:49:36.508270+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "0626a6c77508",
       "slug": "bitcoin-eyes-45k-as-oil-tumbles-tech-stocks-rebound-0626a6c77508",
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
@@ -719,189 +899,9 @@
       "date": "2026-12-09T19:51:45.633394+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "00ef020b0a44",
-      "slug": "ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting-00ef020b0a44",
-      "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
-      "excerpt": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
-      "content": "<p>Ethereum’s post-quantum testnet hums along for 18 hours and counting</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:08.039178+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "2e919539fd10",
-      "slug": "megaport-confirms-5-latitudesh-servers-breached-amid-crypto-theft-claims-2e919539fd10",
-      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-      "excerpt": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-      "content": "<p>Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:09.578170+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "98f6e8099555",
-      "slug": "anthropic-restricts-frontier-ai-models-from-code-breaking-research-98f6e8099555",
-      "title": "Anthropic restricts frontier AI models from code-breaking research",
-      "excerpt": "Anthropic restricts frontier AI models from code-breaking research",
-      "content": "<p>Anthropic restricts frontier AI models from code-breaking research</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:11.117485+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "72a778cb7a86",
-      "slug": "gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy-72a778cb7a86",
-      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-      "excerpt": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-      "content": "<p>GameStop empties Bitcoin holdings less than 18 months after first buy</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:12.674373+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "6c52ddf456df",
-      "slug": "heres-what-happened-in-crypto-today-6c52ddf456df",
-      "title": "Here’s what happened in crypto today",
-      "excerpt": "Here’s what happened in crypto today",
-      "content": "<p>Here’s what happened in crypto today</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:14.220312+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "b096f92cc84d",
-      "slug": "nexo-eyes-2-crypto-exchange-deals-before-year-end-as-funding-tightens-b096f92cc84d",
-      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-      "excerpt": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-      "content": "<p>Nexo eyes 2 crypto exchange deals before year-end as funding tightens</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:15.775713+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "6d9a5b8b92b2",
-      "slug": "can-you-shut-up-already-crypto-world-turns-on-cloudflares-serial-vagueposter-ove-6d9a5b8b92b2",
-      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "excerpt": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "content": "<p>'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:17.590995+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "f3b15e88e82a",
-      "slug": "eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt-f3b15e88e82a",
-      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "excerpt": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "content": "<p>ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:19.136662+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "43bb0f73e997",
-      "slug": "investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike-43bb0f73e997",
-      "title": "investingLive Asia-Pacific market news: A calibrated RBNZ hike",
-      "excerpt": "investingLive Asia-Pacific market news: A calibrated RBNZ hike",
-      "content": "<p>investingLive Asia-Pacific market news: A calibrated RBNZ hike</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:20.852273+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "33e67ff3ec97",
-      "slug": "gold-jewellery-prices-fall-for-the-first-time-since-2022-as-chinas-cpi-settles-a-33e67ff3ec97",
-      "title": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
-      "excerpt": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
-      "content": "<p>Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T05:57:22.391265+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-11T18:26:15.763893+00:00",
+  "lastUpdated": "2026-12-12T09:49:38.008412+00:00",
   "totalCount": 50,
   "newCount": 10
 }
