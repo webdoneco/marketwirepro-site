@@ -1,6 +1,186 @@
 {
   "articles": [
     {
+      "uid": "6c52ddf456df",
+      "slug": "heres-what-happened-in-crypto-today-6c52ddf456df",
+      "title": "Here’s what happened in crypto today",
+      "excerpt": "Here’s what happened in crypto today",
+      "content": "<p>Here’s what happened in crypto today</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:49.069517+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "58c41186626a",
+      "slug": "coinbase-chief-armstrong-says-crypto-will-become-preferred-currency-of-ai-58c41186626a",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "excerpt": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "content": "<p>Coinbase chief Armstrong says crypto will become preferred currency of AI</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:50.621461+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "b960508ddca4",
+      "slug": "how-ai-is-hunting-bugs-in-crypto-code-and-cryptography-b960508ddca4",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "excerpt": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "content": "<p>How AI Is Hunting Bugs in Crypto Code and Cryptography</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:52.454563+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "6ff18875bfd9",
+      "slug": "investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble-6ff18875bfd9",
+      "title": "investingLive European session wrap: US futures fight back as oil prices tumble",
+      "excerpt": "investingLive European session wrap: US futures fight back as oil prices tumble",
+      "content": "<p>investingLive European session wrap: US futures fight back as oil prices tumble</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:54.276646+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "3ae624b61cf9",
+      "slug": "trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-cor-3ae624b61cf9",
+      "title": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
+      "excerpt": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
+      "content": "<p>Trump and Xi set for Florida talks with trade truce deadline just around the corner</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:55.824307+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "4cd80bbca79d",
+      "slug": "i-work-full-time-i-have-a-4000-a-month-income-and-146000-in-debt-at-69-how-do-i--4cd80bbca79d",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "excerpt": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "content": "<p>‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:57.912352+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "2183b34f8b1a",
+      "slug": "im-55-inherited-an-850000-ira-and-owe-300000-on-my-house-at-55-should-i-pay-off--2183b34f8b1a",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "excerpt": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "content": "<p>I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:38:59.455836+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "fdb62fad16cb",
+      "slug": "im-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-is-that-a-fdb62fad16cb",
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "excerpt": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "content": "<p>I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:39:00.996798+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "d9465fa2ee58",
+      "slug": "the-iran-war-is-costing-american-families-2340-each-the-feds-rate-hikes-could-ma-d9465fa2ee58",
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "excerpt": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "content": "<p>The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:39:02.535896+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "6e4bdae74878",
+      "slug": "over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-6e4bdae74878",
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "excerpt": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "content": "<p>Over 65? You have 2 years left to convert to a Roth with this tax break.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-13T01:39:04.080515+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "93213bb811e2",
       "slug": "scaramucci-says-bitcoins-price-may-drop-into-the-low-30000-range-report-93213bb811e2",
       "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
@@ -719,189 +899,9 @@
       "date": "2026-12-10T08:38:46.201832+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "2937fd9c2ce8",
-      "slug": "fed-raises-rates-by-25-basis-points-projects-further-hikes-in-2027-2937fd9c2ce8",
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "excerpt": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "content": "<p>Fed raises rates by 25 basis points, projects further hikes in 2027</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:31.644259+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "73eb42c0dd22",
-      "slug": "lagarde-calls-digital-euro-much-better-than-stablecoins-as-eu-talks-advance-73eb42c0dd22",
-      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-      "excerpt": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-      "content": "<p>Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:33.179124+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "8568a7239986",
-      "slug": "prediction-markets-digital-dollar-face-new-curbs-in-senate-defense-bill-8568a7239986",
-      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-      "excerpt": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-      "content": "<p>Prediction markets, digital dollar face new curbs in Senate defense bill</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:34.715945+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "b0b8313a099e",
-      "slug": "wall-street-already-has-the-customers-crypto-wants-b0b8313a099e",
-      "title": "Wall Street already has the customers crypto wants",
-      "excerpt": "Wall Street already has the customers crypto wants",
-      "content": "<p>Wall Street already has the customers crypto wants</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:36.250951+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e06a75d36b3f",
-      "slug": "bitcoin-reclaims-50k-as-markets-await-fed-rate-decision-e06a75d36b3f",
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "excerpt": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "content": "<p>Bitcoin reclaims $50K as markets await Fed rate decision</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:37.785451+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "003800a139f8",
-      "slug": "polymarket-says-secured-funds-and-pledges-top-fundraising-target-003800a139f8",
-      "title": "Polymarket says secured funds and pledges top fundraising target",
-      "excerpt": "Polymarket says secured funds and pledges top fundraising target",
-      "content": "<p>Polymarket says secured funds and pledges top fundraising target</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:39.318205+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "10785ed7fd61",
-      "slug": "solana-recruits-coinbase-mastercard-and-stripe-for-a-60-member-quantum-defense-s-10785ed7fd61",
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "excerpt": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "content": "<p>Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:41.021492+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "61686cef52cd",
-      "slug": "coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps-61686cef52cd",
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "excerpt": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "content": "<p>Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:42.555157+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "af97754811eb",
-      "slug": "fed-raises-interest-rates-by-25-basis-points-as-bitcoin-again-trades-above-50k-af97754811eb",
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "excerpt": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "content": "<p>Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:44.086373+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "128de13b718a",
-      "slug": "ai-agents-now-drive-nearly-80-of-token-usage-on-openrouter-128de13b718a",
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "excerpt": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "content": "<p>AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-09T19:51:45.633394+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-12T09:49:38.008412+00:00",
+  "lastUpdated": "2026-12-13T01:39:05.580669+00:00",
   "totalCount": 50,
   "newCount": 10
 }
