@@ -1,6 +1,186 @@
 {
   "articles": [
     {
+      "uid": "5a574697e1f2",
+      "slug": "sec-staff-says-certain-defi-lending-activities-dont-require-registration-5a574697e1f2",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "excerpt": "SEC staff says certain DeFi lending activities don’t require registration",
+      "content": "<p>SEC staff says certain DeFi lending activities don’t require registration</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:19.784883+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "7e37adf4919b",
+      "slug": "robinhood-joins-crypto-firms-seeking-us-national-bank-charters-7e37adf4919b",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "excerpt": "Robinhood joins crypto firms seeking US national bank charters",
+      "content": "<p>Robinhood joins crypto firms seeking US national bank charters</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:21.320051+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "6c52ddf456df",
+      "slug": "heres-what-happened-in-crypto-today-6c52ddf456df",
+      "title": "Here’s what happened in crypto today",
+      "excerpt": "Here’s what happened in crypto today",
+      "content": "<p>Here’s what happened in crypto today</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:22.851249+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "f0689465f4a1",
+      "slug": "bitcoin-mining-could-make-a-comeback-as-ai-economics-shift-schwab-strategist-f0689465f4a1",
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "excerpt": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "content": "<p>Bitcoin mining could make a comeback as AI economics shift: Schwab strategist</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:24.385617+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "15ed520f384e",
+      "slug": "commodity-markets-split-on-247-trading-as-crypto-platforms-gain-ground-15ed520f384e",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "excerpt": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "content": "<p>Commodity markets split on 24/7 trading as crypto platforms gain ground</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:25.920908+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "6072b5196297",
+      "slug": "drift-foundation-says-recovery-efforts-will-continue-despite-velocity-closure-6072b5196297",
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "excerpt": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "content": "<p>Drift Foundation says recovery efforts will continue despite Velocity closure</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:27.452321+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "e2667abc180b",
+      "slug": "from-reading-lips-to-guessing-pins-gpt-63-astra-is-getting-creepy-e2667abc180b",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "excerpt": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "content": "<p>From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:29.279566+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "0d1f5bd06cbf",
+      "slug": "chinese-researcher-uses-openai-to-attack-bitcoins-cryptographyshould-holders-be--0d1f5bd06cbf",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "excerpt": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "content": "<p>Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:30.809786+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "4e344b1f079b",
+      "slug": "anthropic-refuses-to-share-full-ai-safety-report-with-uk-lawmakers-even-in-confi-4e344b1f079b",
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "excerpt": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "content": "<p>Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:32.338397+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "d91b7ee80fa3",
+      "slug": "cathie-wood-buys-the-dip-again-ark-adds-16m-of-coinbase-and-circle-at-one-year-l-d91b7ee80fa3",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "excerpt": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "content": "<p>Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-17T00:58:33.871334+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "2efbcdcc73a9",
       "slug": "gemini-seeks-50m-debt-raise-flags-potential-bitcoin-sales-2efbcdcc73a9",
       "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
@@ -719,189 +899,9 @@
       "date": "2026-12-14T23:49:05.519983+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "956508ca7495",
-      "slug": "bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week-956508ca7495",
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "excerpt": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "content": "<p>Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:44.172661+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "1f83c04ff6a4",
-      "slug": "bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain-1f83c04ff6a4",
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "excerpt": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "content": "<p>Bitcoin snaps 9-week losing streak with nearly 3% gain</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:45.717000+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "d2faabc10f49",
-      "slug": "vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest-d2faabc10f49",
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "excerpt": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "content": "<p>Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:47.262692+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "7f8a5c1245ac",
-      "slug": "investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold-7f8a5c1245ac",
-      "title": "investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold",
-      "excerpt": "investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold",
-      "content": "<p>investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:49.183274+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "b49dbd255f28",
-      "slug": "nz-card-spending-drops-33-yy-in-november-as-services-sector-stays-stuck-in-low-g-b49dbd255f28",
-      "title": "NZ card spending drops 3.3% y/y in November as services sector stays stuck in low gear",
-      "excerpt": "NZ card spending drops 3.3% y/y in November as services sector stays stuck in low gear",
-      "content": "<p>NZ card spending drops 3.3% y/y in November as services sector stays stuck in low gear</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:50.732065+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "f2e7bc86a865",
-      "slug": "my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-reg-f2e7bc86a865",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "excerpt": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "content": "<p>My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:52.769796+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "276455be9b86",
-      "slug": "im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-17-276455be9b86",
-      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "excerpt": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "content": "<p>‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:54.311937+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "26e95f650de8",
-      "slug": "what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-rai-26e95f650de8",
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "excerpt": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "content": "<p>What made the Fed change its tune on inflation — and start talking tough about raising rates</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-14T05:46:55.858336+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "57b1dae9bbea",
-      "slug": "sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide-57b1dae9bbea",
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "excerpt": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "content": "<p>Sports betting reportedly linked to increases in US bankruptcy, suicide</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-13T15:11:37.643185+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "162ffb4ce48d",
-      "slug": "australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20-162ffb4ce48d",
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "excerpt": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "content": "<p>Australian PM to discuss wave of cyberattacks with AI chiefs at G-20</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-13T15:11:39.160516+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-16T19:00:59.516086+00:00",
+  "lastUpdated": "2026-12-17T00:58:35.371494+00:00",
   "totalCount": 50,
   "newCount": 10
 }
