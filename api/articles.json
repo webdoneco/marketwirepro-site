@@ -1,6 +1,114 @@
 {
   "articles": [
     {
+      "uid": "6c52ddf456df",
+      "slug": "heres-what-happened-in-crypto-today-6c52ddf456df",
+      "title": "Here’s what happened in crypto today",
+      "excerpt": "Here’s what happened in crypto today",
+      "content": "<p>Here’s what happened in crypto today</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-18T07:28:37.631738+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "f3ef7cf8ac21",
+      "slug": "crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade-f3ef7cf8ac21",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "excerpt": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "content": "<p>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-18T07:28:39.149702+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "6611ef1671d6",
+      "slug": "coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia-6611ef1671d6",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "excerpt": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "content": "<p>Coinbase joins OKX in offering retail perpetual futures in Australia</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-18T07:28:40.685410+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "d950d570a89d",
+      "slug": "investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high-d950d570a89d",
+      "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
+      "excerpt": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
+      "content": "<p>investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-18T07:28:42.543259+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "bb22d28ab85f",
+      "slug": "japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildu-bb22d28ab85f",
+      "title": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
+      "excerpt": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
+      "content": "<p>Japan plans higher company taxes by 2031 to help pay for a record defence buildup</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-18T07:28:44.069837+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "ed29af3d5be3",
+      "slug": "nike-tests-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifes-ed29af3d5be3",
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "excerpt": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "content": "<p>Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-18T07:28:46.047498+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "dfa5e34c7913",
       "slug": "block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures-dfa5e34c7913",
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -791,117 +899,9 @@
       "date": "2026-12-17T06:52:09.830639+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "faa9bf91cffe",
-      "slug": "new-zealand-q3-gdp-grows-just-03-half-the-rbnzs-estimate-as-q2-is-revised-to-zer-faa9bf91cffe",
-      "title": "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
-      "excerpt": "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
-      "content": "<p>New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-17T06:52:11.355974+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "2eb2fa98ca55",
-      "slug": "investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields--2eb2fa98ca55",
-      "title": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
-      "excerpt": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
-      "content": "<p>investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-17T06:52:12.878282+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "408b9dbc6522",
-      "slug": "i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-justify-splurging-on-b-408b9dbc6522",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "excerpt": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "content": "<p>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-17T06:52:14.812287+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "f2e7bc86a865",
-      "slug": "my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-reg-f2e7bc86a865",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "excerpt": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "content": "<p>My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-17T06:52:16.338335+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "3d3766eb7743",
-      "slug": "my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-do-we-protect-it-from-3d3766eb7743",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "excerpt": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "content": "<p>My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-17T06:52:17.863165+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "5a574697e1f2",
-      "slug": "sec-staff-says-certain-defi-lending-activities-dont-require-registration-5a574697e1f2",
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "excerpt": "SEC staff says certain DeFi lending activities don’t require registration",
-      "content": "<p>SEC staff says certain DeFi lending activities don’t require registration</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-17T00:58:19.784883+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-18T01:51:18.824006+00:00",
+  "lastUpdated": "2026-12-18T07:28:47.699561+00:00",
   "totalCount": 50,
-  "newCount": 9
+  "newCount": 6
 }
