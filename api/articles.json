@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "uid": "1afff9efcdcb",
+      "slug": "my-late-mother-promised-me-her-20000-jewelry-collection-10-years-ago-now-my-sist-1afff9efcdcb",
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "excerpt": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "content": "<p>My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-19T20:40:40.761641+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "2750c9cca521",
+      "slug": "my-brother-is-broke-my-parents-are-selling-him-their-850000-house-at-a-discount--2750c9cca521",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "excerpt": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "content": "<p>My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-19T20:40:42.293618+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "67fa68bca26e",
+      "slug": "wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro--67fa68bca26e",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "excerpt": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "content": "<p>Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-19T20:40:43.829230+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "473ba2c70e03",
       "slug": "base-and-arbitrum-race-to-quantum-proof-your-crypto-wallet-by-2027-473ba2c70e03",
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -845,63 +899,9 @@
       "date": "2026-12-18T07:28:44.069837+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "ed29af3d5be3",
-      "slug": "nike-tests-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifes-ed29af3d5be3",
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "excerpt": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "content": "<p>Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T07:28:46.047498+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "dfa5e34c7913",
-      "slug": "block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures-dfa5e34c7913",
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "excerpt": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "content": "<p>Block agrees to $964M penalty over Cash App anti-money laundering failures</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T01:51:04.945766+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "58c83e38e85d",
-      "slug": "ledger-customer-data-exposed-again-this-time-through-bitcoin-wallet-makers-revie-58c83e38e85d",
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "excerpt": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "content": "<p>Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T01:51:06.524192+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-19T17:44:28.623121+00:00",
+  "lastUpdated": "2026-12-19T20:40:45.377155+00:00",
   "totalCount": 50,
-  "newCount": 5
+  "newCount": 3
 }
