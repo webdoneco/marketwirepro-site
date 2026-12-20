@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "uid": "3fab03159243",
+      "slug": "korean-crypto-investors-feeling-quantum-anxiety-as-they-near-retirement-report-3fab03159243",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "excerpt": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "content": "<p>Korean crypto investors feeling quantum anxiety as they near retirement: Report</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-20T08:50:38.682353+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "3d3766eb7743",
       "slug": "my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-do-we-protect-it-from-3d3766eb7743",
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -881,27 +899,9 @@
       "date": "2026-12-18T07:28:40.685410+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "d950d570a89d",
-      "slug": "investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high-d950d570a89d",
-      "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
-      "excerpt": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
-      "content": "<p>investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T07:28:42.543259+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-20T02:44:22.041653+00:00",
+  "lastUpdated": "2026-12-20T08:50:41.102749+00:00",
   "totalCount": 50,
-  "newCount": 0
+  "newCount": 1
 }
