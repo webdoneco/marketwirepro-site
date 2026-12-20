@@ -1,6 +1,78 @@
 {
   "articles": [
     {
+      "uid": "6c52ddf456df",
+      "slug": "heres-what-happened-in-crypto-today-6c52ddf456df",
+      "title": "Here’s what happened in crypto today",
+      "excerpt": "Here’s what happened in crypto today",
+      "content": "<p>Here’s what happened in crypto today</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-20T18:58:57.601572+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "30d4312af5d5",
+      "slug": "north-korea-can-drain-a-crypto-exchange-in-minutes-cashing-out-still-takes-month-30d4312af5d5",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "excerpt": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "content": "<p>North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-20T18:58:59.220538+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "73dd4c7c2381",
+      "slug": "how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-73dd4c7c2381",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "excerpt": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "content": "<p>How Micron morphed into one of America’s biggest moneymakers — in three charts</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-20T18:59:01.288434+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "d3fc0cd47453",
+      "slug": "can-stocks-pull-off-the-sort-of-christmas-miracle-we-havent-seen-in-18-years-d3fc0cd47453",
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "excerpt": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "content": "<p>Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-20T18:59:02.806566+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "a45b6098a317",
       "slug": "how-the-fight-against-financial-crime-is-helping-criminals-a45b6098a317",
       "title": "How the fight against financial crime is helping criminals",
@@ -827,81 +899,9 @@
       "date": "2026-12-18T14:13:16.788480+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "fe7395b32a10",
-      "slug": "ether-reclaims-no-2-spot-from-usdt-as-bitcoin-slips-below-45k-fe7395b32a10",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "excerpt": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "content": "<p>Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T14:13:18.361602+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "f799aeb456f2",
-      "slug": "north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi-f799aeb456f2",
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "excerpt": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "content": "<p>North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T14:13:20.225668+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "fa7b35999cb0",
-      "slug": "morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas-fa7b35999cb0",
-      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "excerpt": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "content": "<p>Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T14:13:21.799920+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "f70b7046db4a",
-      "slug": "why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend-f70b7046db4a",
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "excerpt": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "content": "<p>Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T14:13:23.366143+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-20T14:56:52.985307+00:00",
+  "lastUpdated": "2026-12-20T18:59:04.388900+00:00",
   "totalCount": 50,
-  "newCount": 5
+  "newCount": 4
 }
