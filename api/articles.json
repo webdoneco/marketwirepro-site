@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "uid": "76f776ff5966",
+      "slug": "australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surge-76f776ff5966",
+      "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
+      "excerpt": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
+      "content": "<p>Australian credit growth hits 8% despite five RBA hikes, as business lending surges</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-21T01:23:58.028727+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "30c3e8649c7b",
+      "slug": "us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is--30c3e8649c7b",
+      "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
+      "excerpt": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
+      "content": "<p>US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-21T01:23:59.575199+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "e3e1b58547d3",
       "slug": "hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everythi-e3e1b58547d3",
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -863,45 +899,9 @@
       "date": "2026-12-18T19:06:26.563381+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "98bd36fb8c62",
-      "slug": "uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-98bd36fb8c62",
-      "title": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
-      "excerpt": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
-      "content": "<p>UK retail sales surprise to the upside in November but Black Friday flatters the figures</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T19:06:28.102994+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "6854ea45c076",
-      "slug": "world-liberty-financial-agrees-to-pay-365k-in-justin-sun-legal-costs-6854ea45c076",
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "excerpt": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "content": "<p>World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-18T14:13:12.077890+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-20T22:08:50.667832+00:00",
+  "lastUpdated": "2026-12-21T01:24:01.516651+00:00",
   "totalCount": 50,
-  "newCount": 3
+  "newCount": 2
 }
