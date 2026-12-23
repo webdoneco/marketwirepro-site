@@ -1,6 +1,114 @@
 {
   "articles": [
     {
+      "uid": "8be3563f1f06",
+      "slug": "us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission-8be3563f1f06",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "excerpt": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "content": "<p>US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-23T03:58:33.300039+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "a56a1a47e8c1",
+      "slug": "japan-finds-35-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-bac-a56a1a47e8c1",
+      "title": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
+      "excerpt": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
+      "content": "<p>Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-23T03:58:47.263710+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "408b9dbc6522",
+      "slug": "i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-justify-splurging-on-b-408b9dbc6522",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "excerpt": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "content": "<p>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-23T03:58:49.173020+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "09adaa0bbd92",
+      "slug": "my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-homes-should--09adaa0bbd92",
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "excerpt": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "content": "<p>My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-23T03:58:50.700731+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "04a9c09c3b07",
+      "slug": "my-daughter-39-earns-115000-lives-rent-free-and-has-30000-for-retirement-is-it-t-04a9c09c3b07",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "excerpt": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "content": "<p>My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-23T03:58:52.233254+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "69502721e951",
+      "slug": "nvidia-and-other-chip-stocks-slide-after-the-match-act-passes-chinas-next-move-i-69502721e951",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "excerpt": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "content": "<p>Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-23T03:58:53.782632+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "e014fdda1111",
       "slug": "crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident-e014fdda1111",
       "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
@@ -791,117 +899,9 @@
       "date": "2026-12-21T23:42:30.948025+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "04d38d7cb2bb",
-      "slug": "blackrock-vaneck-funds-rank-highest-in-solana-token-risk-assessment-04d38d7cb2bb",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "excerpt": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "content": "<p>BlackRock, VanEck funds rank highest in Solana token risk assessment</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-21T23:42:32.476753+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e54daecbf80c",
-      "slug": "top-10-best-performing-crypto-assets-of-2026-e54daecbf80c",
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "excerpt": "Top 10 Best-Performing Crypto Assets of 2026",
-      "content": "<p>Top 10 Best-Performing Crypto Assets of 2026</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-21T23:42:34.163275+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "85adde786498",
-      "slug": "decrypts-person-of-the-year-2026-jensen-huang-the-man-the-ai-industry-cant-affor-85adde786498",
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "excerpt": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "content": "<p>Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-21T23:42:35.692074+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "0705a6a5ea0e",
-      "slug": "investinglive-americas-fx-news-wrap-21-dec-its-a-wrap-stocks-climb-but-chip-stoc-0705a6a5ea0e",
-      "title": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
-      "excerpt": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
-      "content": "<p>investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-21T23:42:37.454734+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "83fe6e849063",
-      "slug": "openais-skydive-is-sparking-a-re-think-on-ai-demand-83fe6e849063",
-      "title": "OpenAI's Skydive is sparking a re-think on AI demand",
-      "excerpt": "OpenAI's Skydive is sparking a re-think on AI demand",
-      "content": "<p>OpenAI's Skydive is sparking a re-think on AI demand</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-21T23:42:38.987466+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "8d170d169aa8",
-      "slug": "investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-s-8d170d169aa8",
-      "title": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-      "excerpt": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-      "content": "<p>investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-21T23:42:40.519558+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-22T23:55:52.698382+00:00",
+  "lastUpdated": "2026-12-23T03:58:55.384841+00:00",
   "totalCount": 50,
-  "newCount": 10
+  "newCount": 6
 }
