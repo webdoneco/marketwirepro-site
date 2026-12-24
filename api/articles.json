@@ -1,6 +1,150 @@
 {
   "articles": [
     {
+      "uid": "a7080b673b3b",
+      "slug": "singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours-a7080b673b3b",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "excerpt": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "content": "<p>Singapore police, Tether recover $3.8M in stolen crypto in 6 hours</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:12.821921+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "a5acb96deb57",
+      "slug": "evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr-a5acb96deb57",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "excerpt": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "content": "<p>Evernode to shut down and relaunch after hack, warns against buying EVR</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:14.344837+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "c07bd35c2bc9",
+      "slug": "5-unsettling-ways-ai-could-change-privacy-forever-c07bd35c2bc9",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "excerpt": "5 unsettling ways AI could change privacy forever",
+      "content": "<p>5 unsettling ways AI could change privacy forever</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:15.865299+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "77b0d7c55a8c",
+      "slug": "japan-services-ppi-misses-at-37-but-blame-shipping-labour-heavy-prices-ticked-up-77b0d7c55a8c",
+      "title": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
+      "excerpt": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
+      "content": "<p>Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:17.674794+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "299688608cda",
+      "slug": "ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-gua-299688608cda",
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "excerpt": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "content": "<p>AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:19.486801+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "bde997400394",
+      "slug": "im-no-warren-buffett-i-just-sold-a-property-for-25-million-how-do-i-replace-the--bde997400394",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "excerpt": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "content": "<p>‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:21.008083+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "e4c6f23ce484",
+      "slug": "us-and-china-extend-trade-truce-by-six-months-as-tensions-mount-over-chip-export-e4c6f23ce484",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "excerpt": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "content": "<p>U.S. and China extend trade truce by six months as tensions mount over chip-export bill</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:22.531186+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "5052723c4ecc",
+      "slug": "my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-needs-2000-to-buy-his--5052723c4ecc",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "excerpt": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "content": "<p>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-24T03:31:24.056225+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "c9c9148a6f36",
       "slug": "crypto-wallet-tracker-cielo-to-shut-down-five-months-after-trading-bot-acquisiti-c9c9148a6f36",
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -755,153 +899,9 @@
       "date": "2026-12-22T23:55:45.129552+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "52fedf422e4d",
-      "slug": "the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5440-52fedf422e4d",
-      "title": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
-      "excerpt": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
-      "content": "<p>The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T23:55:46.646984+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "701e310e1df7",
-      "slug": "nvidia-downgraded-to-aa--by-sp-global-ratings-outlook-negative-701e310e1df7",
-      "title": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
-      "excerpt": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
-      "content": "<p>Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T23:55:48.164686+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "023a3188498b",
-      "slug": "richmond-fed-december-composite-index-4-vs-3-prior-023a3188498b",
-      "title": "Richmond Fed December composite Index +4 vs +3 prior",
-      "excerpt": "Richmond Fed December composite Index +4 vs +3 prior",
-      "content": "<p>Richmond Fed December composite Index +4 vs +3 prior</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T23:55:49.680582+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "afef0efbe8c5",
-      "slug": "us-december-consumer-confidence-922-vs-1020-expected-afef0efbe8c5",
-      "title": "US December consumer confidence 92.2 vs 102.0 expected",
-      "excerpt": "US December consumer confidence 92.2 vs 102.0 expected",
-      "content": "<p>US December consumer confidence 92.2 vs 102.0 expected</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T23:55:51.198211+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "efadbde4e86c",
-      "slug": "coindesk-sale-talk-surfaces-3-years-after-bullish-takeover-efadbde4e86c",
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "excerpt": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "content": "<p>CoinDesk sale talk surfaces 3 years after Bullish takeover</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T19:30:27.702508+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "ee637282a869",
-      "slug": "vaneck-joins-race-for-stablecoin-reserves-ahead-of-genius-act-rollout-ee637282a869",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "excerpt": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "content": "<p>VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T19:30:29.235328+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "451e8d18f5f8",
-      "slug": "bitcoin-holds-near-45k-as-chip-stocks-fall-investors-await-us-inflation-data-451e8d18f5f8",
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "excerpt": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "content": "<p>Bitcoin holds near $45K as chip stocks fall, investors await US inflation data</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T19:30:30.766834+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "1881b7dc15c3",
-      "slug": "usdc-issuer-circle-commits-300m-to-arc-derivatives-deal-with-variational-1881b7dc15c3",
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "excerpt": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "content": "<p>USDC issuer Circle commits $300M to Arc derivatives deal with Variational</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-22T19:30:32.307379+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-23T23:20:07.889757+00:00",
+  "lastUpdated": "2026-12-24T03:31:25.714853+00:00",
   "totalCount": 50,
-  "newCount": 10
+  "newCount": 8
 }
