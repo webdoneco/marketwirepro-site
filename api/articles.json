@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "uid": "67b6c24e9f35",
+      "slug": "bitcoin-etfs-draw-282m-on-christmas-eve-reversing-weekly-outflows-67b6c24e9f35",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "excerpt": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "content": "<p>Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-25T09:39:55.078030+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "9503e5b1c8ef",
+      "slug": "from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works-9503e5b1c8ef",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "excerpt": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "content": "<p>From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-25T09:39:56.707028+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "45cf9b048fe4",
       "slug": "6-of-the-biggest-crypto-security-questions-this-year-45cf9b048fe4",
       "title": "6 of the biggest crypto security questions this year",
@@ -863,45 +899,9 @@
       "date": "2026-12-23T18:00:54.437438+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "b804f0526dc7",
-      "slug": "ethereum-devs-back-pq-orbit-for-post-quantum-consensus-upgrade-b804f0526dc7",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "excerpt": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "content": "<p>Ethereum devs back PQ Orbit for post-quantum consensus upgrade</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-23T18:00:55.977824+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "32743fa5a4be",
-      "slug": "paribu-puts-hot-wallet-theft-at-136m-as-withdrawals-resume-32743fa5a4be",
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "excerpt": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "content": "<p>Paribu puts hot wallet theft at $13.6M as withdrawals resume</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-23T18:00:57.529759+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-25T02:40:13.755995+00:00",
+  "lastUpdated": "2026-12-25T09:39:58.933687+00:00",
   "totalCount": 50,
-  "newCount": 1
+  "newCount": 2
 }
