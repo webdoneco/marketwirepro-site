@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "uid": "f83c21f7966b",
+      "slug": "lido-operator-launchnodes-to-exit-ethereum-validators-following-security-breach-f83c21f7966b",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "excerpt": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "content": "<p>Lido operator Launchnodes to exit Ethereum validators following security breach</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-26T01:54:10.637706+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "75afd2788b6e",
+      "slug": "us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-fi-75afd2788b6e",
+      "title": "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
+      "excerpt": "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
+      "content": "<p>US-China trade truce extended to July 10, but a January 1 chip deadline is the first test</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-26T01:54:12.679180+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "9ea2b6d794e2",
       "slug": "bitcoin-went-mainstream-but-can-it-stay-revolutionary-9ea2b6d794e2",
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
@@ -863,45 +899,9 @@
       "date": "2026-12-23T23:19:51.745013+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "c9ab02c47758",
-      "slug": "zelenskyy-signs-law-regulating-ukraines-crypto-market-taxing-profits-c9ab02c47758",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "excerpt": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "content": "<p>Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-23T23:19:53.287287+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "a0551ee9bb2f",
-      "slug": "the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats-a0551ee9bb2f",
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "excerpt": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "content": "<p>The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-23T23:19:55.043840+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-25T21:46:09.539419+00:00",
+  "lastUpdated": "2026-12-26T01:54:14.742376+00:00",
   "totalCount": 50,
-  "newCount": 4
+  "newCount": 2
 }
