@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "uid": "bde997400394",
+      "slug": "im-no-warren-buffett-i-just-sold-a-property-for-25-million-how-do-i-replace-the--bde997400394",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "excerpt": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "content": "<p>‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T09:04:29.010671+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "77b0d7c55a8c",
       "slug": "japan-services-ppi-misses-at-37-but-blame-shipping-labour-heavy-prices-ticked-up-77b0d7c55a8c",
       "title": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
@@ -881,27 +899,9 @@
       "date": "2026-12-24T11:02:42.623783+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "2f322ff18b82",
-      "slug": "investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims-2f322ff18b82",
-      "title": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
-      "excerpt": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
-      "content": "<p>investingLive Asia-Pacific market news: oil shrugs off Houthi claims</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T11:02:44.153002+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-27T02:05:44.627208+00:00",
+  "lastUpdated": "2026-12-27T09:04:30.647945+00:00",
   "totalCount": 50,
-  "newCount": 0
+  "newCount": 1
 }
