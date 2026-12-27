@@ -1,6 +1,132 @@
 {
   "articles": [
     {
+      "uid": "d552cd104b9d",
+      "slug": "the-west-is-building-walls-build-your-plan-b-first-d552cd104b9d",
+      "title": "The West is building walls. Build your plan B first",
+      "excerpt": "The West is building walls. Build your plan B first",
+      "content": "<p>The West is building walls. Build your plan B first</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:24:59.280242+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "6faca6f58488",
+      "slug": "bitcoins-government-adoption-came-with-a-hefty-price-tag-in-2026-6faca6f58488",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "excerpt": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "content": "<p>Bitcoin’s government adoption came with a hefty price tag in 2026</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:25:00.835957+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "8a7f3947caa8",
+      "slug": "the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawma-8a7f3947caa8",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "excerpt": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "content": "<p>The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:25:02.665609+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "2f322ff18b82",
+      "slug": "investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims-2f322ff18b82",
+      "title": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
+      "excerpt": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
+      "content": "<p>investingLive Asia-Pacific market news: oil shrugs off Houthi claims</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:25:04.483473+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "7cb430b2ad87",
+      "slug": "why-history-gives-the-stock-market-a-741-chance-of-rising-again-in-2027-7cb430b2ad87",
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "excerpt": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "content": "<p>Why history gives the stock market a 74.1% chance of rising again in 2027</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:25:06.562264+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "b314e37d6ca1",
+      "slug": "wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-b314e37d6ca1",
+      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "excerpt": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "content": "<p>Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:25:08.115491+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "9b3e38889b61",
+      "slug": "dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-a-9b3e38889b61",
+      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "excerpt": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "content": "<p>Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-27T16:25:09.667997+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "bde997400394",
       "slug": "im-no-warren-buffett-i-just-sold-a-property-for-25-million-how-do-i-replace-the--bde997400394",
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -773,135 +899,9 @@
       "date": "2026-12-24T17:51:26.976362+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "3fbf55844c05",
-      "slug": "an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-3fbf55844c05",
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "excerpt": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "content": "<p>An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T17:51:28.799994+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "a41139124ab0",
-      "slug": "is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-a41139124ab0",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "excerpt": "Is it fair to ask a family member for a loan right before Christmas?",
-      "content": "<p>Is it fair to ask a family member for a loan right before Christmas?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T17:51:30.319018+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "15d3f6b75781",
-      "slug": "cyberattacks-are-driving-the-next-big-ai-trade-15d3f6b75781",
-      "title": "Cyberattacks are driving the next big AI trade",
-      "excerpt": "Cyberattacks are driving the next big AI trade",
-      "content": "<p>Cyberattacks are driving the next big AI trade</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T17:51:31.840046+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "61afae4e487e",
-      "slug": "us-treasury-finalizes-rules-for-state-oversight-of-stablecoins-61afae4e487e",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "excerpt": "US Treasury finalizes rules for state oversight of stablecoins",
-      "content": "<p>US Treasury finalizes rules for state oversight of stablecoins</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T11:02:37.604612+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e8affc02cc8f",
-      "slug": "bitcoin-asian-stocks-find-christmas-cheer-in-us-china-trade-truce-e8affc02cc8f",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "excerpt": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "content": "<p>Bitcoin, Asian stocks find Christmas cheer in US-China trade truce</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T11:02:39.136445+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "991c35005d36",
-      "slug": "over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals-991c35005d36",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "excerpt": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "content": "<p>Over 70% of surveyed Korean banks, brokers eye stablecoin deals</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T11:02:40.667336+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "0c273e4f1602",
-      "slug": "heads-up-which-markets-are-closed-over-the-christmas-holidays-0c273e4f1602",
-      "title": "Heads up: Which markets are closed over the Christmas holidays?",
-      "excerpt": "Heads up: Which markets are closed over the Christmas holidays?",
-      "content": "<p>Heads up: Which markets are closed over the Christmas holidays?</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-24T11:02:42.623783+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-27T09:04:30.647945+00:00",
+  "lastUpdated": "2026-12-27T16:25:11.332454+00:00",
   "totalCount": 50,
-  "newCount": 1
+  "newCount": 7
 }
