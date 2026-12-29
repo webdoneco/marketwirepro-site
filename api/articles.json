@@ -1,6 +1,186 @@
 {
   "articles": [
     {
+      "uid": "b37866cb2958",
+      "slug": "stablecoins-are-changing-wall-streets-thinking-on-blockchains-kraken-co-ceo-b37866cb2958",
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "excerpt": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "content": "<p>Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:47.631709+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "747f0d30e1ff",
+      "slug": "metaplanet-invests-in-japanese-fintech-nudge-plans-bitcoin-rewards-card-747f0d30e1ff",
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "excerpt": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "content": "<p>Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:49.176801+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "bd1167419a27",
+      "slug": "south-koreas-ftc-backs-plan-to-let-crypto-exchanges-hire-market-makers-bd1167419a27",
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "excerpt": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "content": "<p>South Korea’s FTC backs plan to let crypto exchanges hire market makers</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:50.718190+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "940d009d70ae",
+      "slug": "kazakhstan-adds-mined-bitcoin-to-crypto-reserve-minister-says-940d009d70ae",
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "excerpt": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "content": "<p>Kazakhstan adds mined Bitcoin to crypto reserve, minister says</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:52.258037+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "776df458b5aa",
+      "slug": "bitcoin-capital-outflows-hit-record-pace-as-realized-cap-falls-66-776df458b5aa",
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "excerpt": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "content": "<p>Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:53.800860+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "820b4d7a0255",
+      "slug": "bitmine-leans-on-buybacks-yield-as-ethereum-buying-streak-ends-after-76-weeks-820b4d7a0255",
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "excerpt": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "content": "<p>Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:55.547431+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "e51524497265",
+      "slug": "the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-chang-e51524497265",
+      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "excerpt": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "content": "<p>The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:57.088506+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "ed093b9d20de",
+      "slug": "who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups-ed093b9d20de",
+      "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+      "excerpt": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+      "content": "<p>Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:51:58.635279+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "05027649728c",
+      "slug": "case-schiller-home-price-index-02-vs-01-estimate-yoy-24-vs-26-last-month-05027649728c",
+      "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+      "excerpt": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+      "content": "<p>Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:52:00.376067+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "204066549c42",
+      "slug": "kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wal-204066549c42",
+      "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+      "excerpt": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+      "content": "<p>Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2026-12-29T16:52:01.936269+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "67787a99ee9a",
       "slug": "bitcoin-etfs-extend-christmas-recovery-with-449m-in-3-day-inflows-67787a99ee9a",
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
@@ -719,189 +899,9 @@
       "date": "2026-12-27T20:50:07.748369+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "0c273e4f1602",
-      "slug": "heads-up-which-markets-are-closed-over-the-christmas-holidays-0c273e4f1602",
-      "title": "Heads up: Which markets are closed over the Christmas holidays?",
-      "excerpt": "Heads up: Which markets are closed over the Christmas holidays?",
-      "content": "<p>Heads up: Which markets are closed over the Christmas holidays?</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T20:50:09.540536+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "6763abc238b7",
-      "slug": "the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-6763abc238b7",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "excerpt": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "content": "<p>The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T20:50:11.486822+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "4cd80bbca79d",
-      "slug": "i-work-full-time-i-have-a-4000-a-month-income-and-146000-in-debt-at-69-how-do-i--4cd80bbca79d",
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "excerpt": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "content": "<p>‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T20:50:13.019660+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "7c88c00903cb",
-      "slug": "well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-7c88c00903cb",
-      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "excerpt": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "content": "<p>‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T20:50:14.552643+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "d552cd104b9d",
-      "slug": "the-west-is-building-walls-build-your-plan-b-first-d552cd104b9d",
-      "title": "The West is building walls. Build your plan B first",
-      "excerpt": "The West is building walls. Build your plan B first",
-      "content": "<p>The West is building walls. Build your plan B first</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T16:24:59.280242+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "6faca6f58488",
-      "slug": "bitcoins-government-adoption-came-with-a-hefty-price-tag-in-2026-6faca6f58488",
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "excerpt": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "content": "<p>Bitcoin’s government adoption came with a hefty price tag in 2026</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T16:25:00.835957+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "8a7f3947caa8",
-      "slug": "the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawma-8a7f3947caa8",
-      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "excerpt": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "content": "<p>The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T16:25:02.665609+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "2f322ff18b82",
-      "slug": "investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims-2f322ff18b82",
-      "title": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
-      "excerpt": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
-      "content": "<p>investingLive Asia-Pacific market news: oil shrugs off Houthi claims</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T16:25:04.483473+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "7cb430b2ad87",
-      "slug": "why-history-gives-the-stock-market-a-741-chance-of-rising-again-in-2027-7cb430b2ad87",
-      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "excerpt": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "content": "<p>Why history gives the stock market a 74.1% chance of rising again in 2027</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T16:25:06.562264+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "b314e37d6ca1",
-      "slug": "wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-b314e37d6ca1",
-      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "excerpt": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "content": "<p>Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-27T16:25:08.115491+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-29T08:55:26.888893+00:00",
+  "lastUpdated": "2026-12-29T16:52:03.436411+00:00",
   "totalCount": 50,
   "newCount": 10
 }
