@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "uid": "dfb7ddead674",
+      "slug": "spacex-stock-sinks-after-musks-engineers-get-caught-secretly-using-claude-to-tra-dfb7ddead674",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "excerpt": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "content": "<p>SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T08:44:27.025537+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "b6ad08a2e65a",
       "slug": "its-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost--b6ad08a2e65a",
       "title": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
@@ -881,27 +899,9 @@
       "date": "2026-12-30T18:18:00.956521+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "55d1d50639a4",
-      "slug": "zcash-co-founder-aims-to-make-privacy-proofs-quantum-resistant-within-weeks-55d1d50639a4",
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "excerpt": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "content": "<p>Zcash co-founder aims to make privacy proofs quantum-resistant within weeks</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:02.487705+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2027-01-01T01:28:51.786655+00:00",
+  "lastUpdated": "2027-01-01T08:44:28.935669+00:00",
   "totalCount": 50,
-  "newCount": 8
+  "newCount": 1
 }
