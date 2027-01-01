@@ -1,6 +1,150 @@
 {
   "articles": [
     {
+      "uid": "b6ad08a2e65a",
+      "slug": "its-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost--b6ad08a2e65a",
+      "title": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+      "excerpt": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+      "content": "<p>It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:39.195370+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "1aaf566dbdd0",
+      "slug": "investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up--1aaf566dbdd0",
+      "title": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
+      "excerpt": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
+      "content": "<p>investingLive European session wrap: Oil surges as Middle East tensions flare up again</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:40.711904+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "ab4e141b2967",
+      "slug": "retirees-fear-their-401ks-will-run-dry-so-why-do-the-rest-of-us-treat-our-payche-ab4e141b2967",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "excerpt": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "content": "<p>Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:42.458988+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "8e003f0b4b8a",
+      "slug": "the-years-most-popular-moneyist-letter-came-from-a-walmart-worker-in-his-70s-8e003f0b4b8a",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "excerpt": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "content": "<p>The year’s most popular Moneyist letter came from a Walmart worker in his 70s</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:43.979518+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "4976cd7de67a",
+      "slug": "my-financial-adviser-is-targeting-a-double-digit-return-in-my-60s-should-i-be-su-4976cd7de67a",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "excerpt": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "content": "<p>My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:45.498731+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "b6c8026a518b",
+      "slug": "how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-a-b6c8026a518b",
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "excerpt": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "content": "<p>How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:47.017642+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "e40504a72b77",
+      "slug": "social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retire-e40504a72b77",
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "excerpt": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "content": "<p>Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:48.535409+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "fca15063d2b0",
+      "slug": "nvidias-stock-just-had-its-worst-year-since-2022-why-analysts-are-betting-on-a-b-fca15063d2b0",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "excerpt": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "content": "<p>Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/955447/pexels-photo-955447.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-01T01:28:50.057394+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "6d4a248e14d0",
       "slug": "cryptos-new-years-resolutions-what-industry-leaders-want-to-see-in-2027-6d4a248e14d0",
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
@@ -755,153 +899,9 @@
       "date": "2026-12-30T18:18:02.487705+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "373ed57f618e",
-      "slug": "us-judge-freezes-approvals-for-stock-perps-on-coinbase-and-kalshi-373ed57f618e",
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "excerpt": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "content": "<p>US judge freezes approvals for stock perps on Coinbase and Kalshi</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:04.019954+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "91268f65b55d",
-      "slug": "would-bitcoin-survive-a-zombie-apocalypse-big-questions-91268f65b55d",
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "excerpt": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "content": "<p>Would Bitcoin survive a zombie apocalypse? Big Questions</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:05.552297+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "dfb7ddead674",
-      "slug": "spacex-stock-sinks-after-musks-engineers-get-caught-secretly-using-claude-to-tra-dfb7ddead674",
-      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "excerpt": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "content": "<p>SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:07.253586+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e9d2986515ce",
-      "slug": "21shares-is-closing-its-dogecoin-ethereum-and-solana-etfs-e9d2986515ce",
-      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "excerpt": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "content": "<p>21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6771985/pexels-photo-6771985.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:08.786404+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e15d11e71390",
-      "slug": "coinbase-confirms-christmas-day-hack-cost-it-875-million-blames-it-on-solana-bug-e15d11e71390",
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-      "excerpt": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-      "content": "<p>Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:10.320051+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "e7915feac635",
-      "slug": "the-year-in-crypto-etfs-2026-wall-street-built-more-doors-as-investors-headed-fo-e7915feac635",
-      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-      "excerpt": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-      "content": "<p>The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:11.847825+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "c5222a427eb3",
-      "slug": "european-stocks-rise-as-us-stocks-slide-c5222a427eb3",
-      "title": "European stocks rise as US stocks slide",
-      "excerpt": "European stocks rise as US stocks slide",
-      "content": "<p>European stocks rise as US stocks slide</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T18:18:13.623966+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "47122fbfb5a9",
-      "slug": "bitcoin-buyers-on-coinbase-binance-in-focus-as-50k-breakout-stays-play-47122fbfb5a9",
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "excerpt": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "content": "<p>Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-30T10:59:31.024117+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2026-12-31T20:18:13.163245+00:00",
+  "lastUpdated": "2027-01-01T01:28:51.786655+00:00",
   "totalCount": 50,
-  "newCount": 10
+  "newCount": 8
 }
