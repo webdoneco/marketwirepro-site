@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "uid": "a888a49bccea",
+      "slug": "december-crypto-hack-losses-fall-25-to-206m-peckshield-says-a888a49bccea",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "excerpt": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "content": "<p>December crypto hack losses fall 25% to $206M, PeckShield says</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/7534777/pexels-photo-7534777.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-02T09:55:15.610668+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "2b354b0b7b3e",
+      "slug": "china-proposes-ai-law-requiring-companies-to-keep-systems-under-control-2b354b0b7b3e",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "excerpt": "China proposes AI law requiring companies to keep systems under control",
+      "content": "<p>China proposes AI law requiring companies to keep systems under control</p>",
+      "category": "crypto",
+      "image": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "crypto",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-02T09:55:17.140330+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "71eac5afe8a7",
       "slug": "us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-kham-71eac5afe8a7",
       "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
@@ -863,45 +899,9 @@
       "date": "2026-12-31T12:33:57.269151+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "2e8f427a834d",
-      "slug": "bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated-2e8f427a834d",
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "excerpt": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "content": "<p>Bitcoin briefly tops $51K as $350M in BTC shorts liquidated</p>",
-      "category": "crypto",
-      "image": "https://images.pexels.com/photos/6772076/pexels-photo-6772076.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "crypto",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-31T04:13:04.503124+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "ee870a49b37d",
-      "slug": "investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-jan-ee870a49b37d",
-      "title": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
-      "excerpt": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
-      "content": "<p>investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-31T04:13:06.220662+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2027-01-02T02:58:53.860433+00:00",
+  "lastUpdated": "2027-01-02T09:55:19.643930+00:00",
   "totalCount": 50,
-  "newCount": 3
+  "newCount": 2
 }
