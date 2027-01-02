@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "uid": "71eac5afe8a7",
+      "slug": "us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-kham-71eac5afe8a7",
+      "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+      "excerpt": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+      "content": "<p>US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-02T02:58:48.701663+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "848f76edf781",
+      "slug": "trump-expected-to-authorize-more-strikes-on-iran---report-848f76edf781",
+      "title": "Trump expected to authorize more strikes on Iran - report",
+      "excerpt": "Trump expected to authorize more strikes on Iran - report",
+      "content": "<p>Trump expected to authorize more strikes on Iran - report</p>",
+      "category": "forex",
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "forex",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-02T02:58:50.238989+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
+      "uid": "ff0d90db93a0",
+      "slug": "oil-jumps-in-offshore-trading-bitcoin-slides-as-us-and-israel-launch-new-strikes-ff0d90db93a0",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "excerpt": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "content": "<p>Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran</p>",
+      "category": "stocks",
+      "image": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": [
+        "stocks",
+        "markets",
+        "finance",
+        "trading"
+      ],
+      "date": "2027-01-02T02:58:52.249811+00:00",
+      "readTime": 2,
+      "author": "MarketWirePro Desk"
+    },
+    {
       "uid": "d3acc6df3b7c",
       "slug": "where-cryptos-biggest-predictions-went-wrong-in-2026-d3acc6df3b7c",
       "title": "Where crypto’s biggest predictions went wrong in 2026",
@@ -845,63 +899,9 @@
       "date": "2026-12-31T04:13:06.220662+00:00",
       "readTime": 2,
       "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "31c6b9760a87",
-      "slug": "chinas-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing-31c6b9760a87",
-      "title": "China's factories shrink for a third month, but high-tech makers are still growing",
-      "excerpt": "China's factories shrink for a third month, but high-tech makers are still growing",
-      "content": "<p>China's factories shrink for a third month, but high-tech makers are still growing</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-31T04:13:07.744731+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "054157c2692b",
-      "slug": "china-pmi-manufacturing-495-expected-495-services-500-prior-497-054157c2692b",
-      "title": "China PMI: Manufacturing 49.5 (expected 49.5) Services 50.0 (prior 49.7)",
-      "excerpt": "China PMI: Manufacturing 49.5 (expected 49.5) Services 50.0 (prior 49.7)",
-      "content": "<p>China PMI: Manufacturing 49.5 (expected 49.5) Services 50.0 (prior 49.7)</p>",
-      "category": "forex",
-      "image": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "forex",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-31T04:13:09.271024+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
-    },
-    {
-      "uid": "7b246e9cc69d",
-      "slug": "my-brother-took-in-our-father-but-now-hes-evicting-my-two-sisters-from-our-famil-7b246e9cc69d",
-      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-      "excerpt": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-      "content": "<p>My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?</p>",
-      "category": "stocks",
-      "image": "https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=800",
-      "tags": [
-        "stocks",
-        "markets",
-        "finance",
-        "trading"
-      ],
-      "date": "2026-12-31T04:13:11.053058+00:00",
-      "readTime": 2,
-      "author": "MarketWirePro Desk"
     }
   ],
-  "lastUpdated": "2027-01-01T22:32:24.821421+00:00",
+  "lastUpdated": "2027-01-02T02:58:53.860433+00:00",
   "totalCount": 50,
-  "newCount": 8
+  "newCount": 3
 }
